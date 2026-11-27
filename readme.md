@@ -1,4 +1,16 @@
-# The Pawn embedded scripting language
+# P3D Pawn - The Pawn embedded scripting language
+*A fork of https://codeberg.org/compuphase/pawn/, maintained by The P3D Project*
+
+> Want to help? Join the [Discord!](https://discord.gg/CQnkc5gS6a) Any help, big or small, would be greatly appreciated!
+
+![Stars](https://img.shields.io/github/stars/p3d-project/p3d-pawn?style=flat-square&color=gold)
+![Forks](https://img.shields.io/github/forks/p3d-project/p3d-pawn?style=flat-square&color=blue)
+![Last Commit](https://img.shields.io/github/last-commit/p3d-project/p3d-pawn?style=flat-square&color=green)
+![License](https://img.shields.io/badge/license-Apache_2.0-red)
+
+![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white)
+
+[![Discord](https://img.shields.io/discord/1498850477545357482?label=Discord&logo=discord&style=flat-square&color=5865F2)](https://discord.gg/CQnkc5gS6a)
 
 Pawn is a simple, typeless, extension language with a C-like syntax.
 The Pawn compiler outputs P-code (or bytecode) that subsequently runs on an
@@ -167,4 +179,16 @@ program by amx_Init().
    convenient. Finally, note that the 16-bit DLL uses `__cdecl` calling
    convention for its exported functions, for reasons explained below.)
 
+---
 
+![Alt](https://repobeats.axiom.co/api/embed/f072befa3d799ab55d7a9dbbb4d58afdec4e2207.svg "Repobeats analytics image")
+
+---
+
+## Legal
+### License
+The original source code is licensed under the "Apache License" version 2.0 plus an exception clause regarding static linking. Copyright (c) 1997-2025 by CompuPhase
+
+Changes to the source code are licensed under the same license when applicable.
+
+If you want to use the repo in a commercial application, contact thep3dproject@gmail.com for solutions.
